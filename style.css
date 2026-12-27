@@ -1,0 +1,10 @@
+:root { color-scheme: light dark; --text: #1a1d21; --bg: #fff; --line: #d5d9de; --link: #0b6b4c; }
+@media (prefers-color-scheme: dark) { :root { --text: #eceff2; --bg: #0e1013; --line: #343a43; --link: #9fe3c1; } }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, "Segoe UI", Roboto, sans-serif; }
+nav, main { max-width: 760px; margin: auto; padding: 16px 20px; }
+nav { display: flex; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); }
+a { color: var(--link); }
+h1 { font-size: 28px; line-height: 1.2; } h2 { font-size: 19px; margin-top: 28px; }
+.date { opacity: .75; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; } th, td { text-align: start; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); }
+hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
